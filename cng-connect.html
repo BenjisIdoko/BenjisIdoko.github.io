@@ -1,9 +1,5 @@
 <!doctype html>
 <html lang="en" data-glass="B">
-<!DOCTYPE html>
-
-<html lang="en">
-
 <head>
     <meta charset="utf-8" />
     <script>(function(){try{var t=localStorage.getItem('bie-theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}})()</script>
@@ -34,11 +30,15 @@
 
 
     <title>CNG-Connect: Benjamin Emmanuel</title>
+    <link rel="preload" as="image" href="assets/cng/map-desktop.webp" fetchpriority="high" />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
         href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap"
-        rel="stylesheet" />
+        rel="stylesheet"
+        media="print"
+        onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet" /></noscript>
 
     <style>
 /* Hallmark · checked: 2026-11-18 · genre: editorial (inferred)
@@ -143,7 +143,7 @@ main ol>li:last-child{border-bottom-color:transparent!important}
 <div style="padding: 18px 20px 0px 0px;"><dt style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em;'>Live</dt><dd style="margin: 6px 0px 0px;"><a href="https://cngconnect.com.ng" rel="noopener" target="_blank">cngconnect.com.ng ↗</a></dd></div>
 </dl>
 <div style="margin-top: clamp(32px, 5vw, 48px); background: color-mix(in srgb, var(--case-green) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 24px; padding: clamp(16px, 3vw, 40px);">
-<img alt="CNG-Connect desktop map with station list" fetchpriority="high" src="assets/cng/map-desktop.webp" style="width: 100%; height: auto; border-radius: 14px; display: block;"/>
+<img alt="CNG-Connect desktop map with station list" fetchpriority="high" width="1600" height="846" src="assets/cng/map-desktop.webp" style="width: 100%; height: auto; border-radius: 14px; display: block;"/>
 </div>
 </section>
 <section style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
@@ -198,7 +198,7 @@ main ol>li:last-child{border-bottom-color:transparent!important}
 <p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--case-ink); margin: 0px 0px 14px;'>Design</p>
 <h2 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.04em; line-height: 1.02; margin: 0px 0px 16px; max-width: 18ch;'>Where can I fill up right now?</h2>
 <p style="font-size: 17px; line-height: 1.6; color: var(--ink-2); max-width: 40em; margin: 0px 0px 40px;">The app is built around the one question drivers ask on the road.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(24px, 3vw, 40px) clamp(20px, 3vw, 32px);"><figure style="margin: 0px;"><div style="background: color-mix(in srgb, var(--case-green) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 20px; padding: clamp(20px, 3vw, 40px); display: flex; justify-content: center;"><img alt="CNG-Connect onboarding screen" loading="lazy" src="assets/cng/i0.webp" style="width: min(100%, 300px); height: auto; display: block;"/></div><figcaption style="margin-top: 16px;"><b style="font-weight: 600;">Onboarding</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px;">Four short screens explain live pressure and queue status before sign-in, with a skip at every step.</p></figcaption></figure><figure style="margin: 0px;"><div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border-radius: 20px; padding: clamp(20px, 3vw, 40px); display: flex; justify-content: center;"><img alt="Onboarding screen about state alerts and proximity chat" loading="lazy" src="assets/cng/i2.webp" style="width: min(100%, 300px); height: auto; display: block;"/></div><figcaption style="margin-top: 16px;"><b style="font-weight: 600;">Proximity alerts</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px;">Drivers get alerts when nearby stations restock and can chat with others refilling alongside them.</p></figcaption></figure></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(24px, 3vw, 40px) clamp(20px, 3vw, 32px);"><figure style="margin: 0px;"><div style="background: color-mix(in srgb, var(--case-green) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 20px; padding: clamp(20px, 3vw, 40px); display: flex; justify-content: center;"><img alt="CNG-Connect onboarding screen" loading="lazy" decoding="async" width="856" height="1742" src="assets/cng/i0.webp" style="width: min(100%, 300px); height: auto; display: block;"/></div><figcaption style="margin-top: 16px;"><b style="font-weight: 600;">Onboarding</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px;">Four short screens explain live pressure and queue status before sign-in, with a skip at every step.</p></figcaption></figure><figure style="margin: 0px;"><div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border-radius: 20px; padding: clamp(20px, 3vw, 40px); display: flex; justify-content: center;"><img alt="Onboarding screen about state alerts and proximity chat" loading="lazy" decoding="async" width="856" height="1742" src="assets/cng/i2.webp" style="width: min(100%, 300px); height: auto; display: block;"/></div><figcaption style="margin-top: 16px;"><b style="font-weight: 600;">Proximity alerts</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px;">Drivers get alerts when nearby stations restock and can chat with others refilling alongside them.</p></figcaption></figure></div>
 </section>
 <section style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
 <p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--case-ink); margin: 0px 0px 14px;'>Build</p>
@@ -329,7 +329,7 @@ main ol>li:last-child{border-bottom-color:transparent!important}
 <p style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.035em; line-height: 1.05; margin: 0px;'>Unitora</p>
 <p style="color: var(--ink-soft); margin: 8px 0px 0px;">Making property investment feel as safe as a bank.</p>
 </div>
-<div style="background: color-mix(in srgb, var(--case-navy) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 16px; padding: 14px;"><div style="position: relative; aspect-ratio: 16 / 7;"><img alt="Unitora investor dashboard screenshot" loading="lazy" src="assets/live/uni.webp" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 10px; display: block;"/></div></div>
+<div style="background: color-mix(in srgb, var(--case-navy) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 16px; padding: 14px;"><div style="position: relative; aspect-ratio: 16 / 7;"><img alt="Unitora investor dashboard screenshot" loading="lazy" decoding="async" width="1440" height="900" src="assets/live/uni.webp" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 10px; display: block;"/></div></div>
 </a>
 </section></main><footer style="background: var(--invert-bg); color: var(--on-ink-4);">
 <div style="max-width: 1240px; margin: 0px auto; padding: 28px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px;">
@@ -341,9 +341,9 @@ main ol>li:last-child{border-bottom-color:transparent!important}
 </nav>
 </div></footer>
 <script src="./theme.js?v=b14549fe" defer></script>
-<script src="./site-fx.js?v=cacc7062" defer></script>
-<script src="./motion-fx.js?v=8537e803" defer></script>
-<script src="./glass-fx.js?v=9a18c4e0" defer></script>
+<script src="./site-fx.js?v=b33e737e" defer></script>
+<script src="./motion-fx.js?v=7f44bbcc" defer></script>
+<script src="./glass-fx.js?v=5188fd51" defer></script>
 <script src="./link-preview.js?v=dc71adf8" defer></script>
 <script src="./site.js?v=458e6850" defer></script>
 </body>

@@ -62,12 +62,16 @@
     />
 
     <title>Benjamin Emmanuel: Product designer and design engineer</title>
+    <link rel="preload" as="image" href="assets/portrait.webp" fetchpriority="high" />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;family=Caveat:wght@500&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet" /></noscript>
 
     <style>
 /* Hallmark · checked: 2026-11-18 · genre: editorial (inferred)
@@ -303,7 +307,7 @@ footer#contact{background:color-mix(in srgb,var(--invert-bg) 82%,transparent)!im
 <p class="wk-sr" role="status" aria-live="polite" id="wk-status"></p>
 <div class="wk-grid" data-view="all">
 <article class="wk-card" data-show="cng" data-featured="" id="cng-connect">
-<div class="wk-media"><img src="assets/live/cng.webp" alt="The CNG-Connect app homepage" width="1440" height="900" loading="lazy"></div>
+<div class="wk-media"><img src="assets/live/cng.webp" alt="The CNG-Connect app homepage" width="1440" height="900" loading="lazy" decoding="async"></div>
 <div class="wk-body">
 <div class="wk-meta"><span class="wk-num">01</span><span>CNG-Connect</span><span class="wk-live-pill"><i></i>Live</span><span class="wk-own">My own product</span></div>
 <h3 class="wk-title"><button type="button" data-open-dialog="dlg-cng" aria-haspopup="dialog">Helping drivers find gas before they join the queue</button></h3>
@@ -313,7 +317,7 @@ footer#contact{background:color-mix(in srgb,var(--invert-bg) 82%,transparent)!im
 </div>
 </article>
 <article class="wk-card" data-show="pf" id="payforce">
-<div class="wk-media" style="background:var(--navy-card)"><div class="wk-phones" aria-hidden="true"><img src="assets/payforce/pf-tiers.webp" alt="" width="780" height="1688" loading="lazy"><img src="assets/payforce/pf-home.webp" alt="" width="780" height="1688" loading="lazy"><img src="assets/payforce/pf-receipt.webp" alt="" width="780" height="1688" loading="lazy"></div></div>
+<div class="wk-media" style="background:var(--navy-card)"><div class="wk-phones" aria-hidden="true"><img src="assets/payforce/pf-tiers.webp" alt="" width="780" height="1688" loading="lazy" decoding="async"><img src="assets/payforce/pf-home.webp" alt="" width="780" height="1688" loading="lazy" decoding="async"><img src="assets/payforce/pf-receipt.webp" alt="" width="780" height="1688" loading="lazy" decoding="async"></div></div>
 <div class="wk-body">
 <div class="wk-meta"><span class="wk-num">02</span><span>Payforce by FairMoney</span><span>Mobile banking</span></div>
 <h3 class="wk-title"><button type="button" data-open-dialog="dlg-pf" aria-haspopup="dialog">A banking app for agents and merchants</button></h3>
@@ -323,7 +327,7 @@ footer#contact{background:color-mix(in srgb,var(--invert-bg) 82%,transparent)!im
 </div>
 </article>
 <article class="wk-card" data-show="unitora" id="unitora">
-<div class="wk-media"><img src="assets/live/uni.webp" alt="The Unitora homepage" width="1440" height="900" loading="lazy"></div>
+<div class="wk-media"><img src="assets/live/uni.webp" alt="The Unitora homepage" width="1440" height="900" loading="lazy" decoding="async"></div>
 <div class="wk-body">
 <div class="wk-meta"><span class="wk-num">03</span><span>Unitora</span><span class="wk-live-pill"><i></i>Live</span></div>
 <h3 class="wk-title"><button type="button" data-open-dialog="dlg-unitora" aria-haspopup="dialog">Making property investment feel as safe as a bank</button></h3>
@@ -333,7 +337,7 @@ footer#contact{background:color-mix(in srgb,var(--invert-bg) 82%,transparent)!im
 </div>
 </article>
 <article class="wk-card" data-show="nj" id="nigerian-jollof-nyc">
-<div class="wk-media"><img src="assets/live/nj.webp" alt="The Nigerian Jollof NYC homepage" width="1440" height="900" loading="lazy"></div>
+<div class="wk-media"><img src="assets/live/nj.webp" alt="The Nigerian Jollof NYC homepage" width="1440" height="900" loading="lazy" decoding="async"></div>
 <div class="wk-body">
 <div class="wk-meta"><span class="wk-num">04</span><span>Nigerian Jollof NYC</span><span class="wk-live-pill"><i></i>Live</span></div>
 <h3 class="wk-title"><button type="button" data-open-dialog="dlg-nj" aria-haspopup="dialog">Putting a caterer’s real menu online</button></h3>
@@ -343,7 +347,7 @@ footer#contact{background:color-mix(in srgb,var(--invert-bg) 82%,transparent)!im
 </div>
 </article>
 <article class="wk-card" data-show="hr" id="church-hr-manager">
-<div class="wk-media"><img src="assets/hr/s2.webp" alt="The Skraibe ministry overview dashboard" width="1800" height="1059" loading="lazy"></div>
+<div class="wk-media"><img src="assets/hr/s2.webp" alt="The Skraibe ministry overview dashboard" width="1800" height="1059" loading="lazy" decoding="async"></div>
 <div class="wk-body">
 <div class="wk-meta"><span class="wk-num">05</span><span>Skraibe</span><span>The Transforming Church, Ushafa</span><span class="wk-live-pill"><i></i>Live</span></div>
 <h3 class="wk-title"><button type="button" data-open-dialog="dlg-hr" aria-haspopup="dialog">Proving volunteers are on site before they clock in</button></h3>
@@ -588,9 +592,9 @@ footer#contact{background:color-mix(in srgb,var(--invert-bg) 82%,transparent)!im
 </div>
 </div></footer>
 <script src="./theme.js?v=b14549fe" defer></script>
-<script src="./site-fx.js?v=cacc7062" defer></script>
-<script src="./motion-fx.js?v=8537e803" defer></script>
-<script src="./glass-fx.js?v=9a18c4e0" defer></script>
+<script src="./site-fx.js?v=b33e737e" defer></script>
+<script src="./motion-fx.js?v=7f44bbcc" defer></script>
+<script src="./glass-fx.js?v=5188fd51" defer></script>
 <script src="./link-preview.js?v=dc71adf8" defer></script>
 <script src="./site.js?v=458e6850" defer></script>
 <script src="./work.js?v=17550830" defer></script>

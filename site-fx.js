@@ -5,8 +5,14 @@
 
   // ---------- clock + pulse ----------
   const fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Lagos' });
-  const tick = () => document.querySelectorAll('[data-clock]').forEach(el => { el.textContent = fmt.format(new Date()) + ' WAT'; });
-  setInterval(tick, 1000);
+  let lastClock = '';
+  const tick = () => {
+    const next = fmt.format(new Date()) + ' WAT';
+    if (next === lastClock) return;
+    lastClock = next;
+    document.querySelectorAll('[data-clock]').forEach(el => { el.textContent = next; });
+  };
+  setInterval(tick, 10000);
   addEventListener('load', tick);
   const pulse = el => { if (el.__p || reduced) return; el.__p = 1; el.animate([{ boxShadow: '0 0 0 0 rgba(46,158,99,.55)' }, { boxShadow: '0 0 0 7px rgba(46,158,99,0)' }], { duration: 1800, iterations: Infinity, easing: 'ease-out' }); };
 
@@ -282,20 +288,22 @@
   };
 
   // ---------- marquee ----------
-  let vel = 0, lastY = scrollY;
+  let vel = 0, lastY = scrollY, mRaf = 0;
   const marquees = [];
-  const marquee = () => document.querySelectorAll('[data-marquee]').forEach(el => once(el, () => {
-    const a = el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 38000, iterations: Infinity });
-    marquees.push({ el, a });
-  }));
   const mloop = () => {
     const d = scrollY - lastY; lastY = scrollY;
     vel += (d - vel) * 0.12;
     const dir = vel < -0.5 ? -1 : 1;
     marquees.forEach(m => { if (m.el.isConnected) m.a.playbackRate = dir * (1 + Math.min(Math.abs(vel) * 0.35, 8)); });
-    requestAnimationFrame(mloop);
+    mRaf = marquees.length ? requestAnimationFrame(mloop) : 0;
   };
-  requestAnimationFrame(mloop);
+  const marquee = () => {
+    document.querySelectorAll('[data-marquee]').forEach(el => once(el, () => {
+      const a = el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 38000, iterations: Infinity });
+      marquees.push({ el, a });
+    }));
+    if (marquees.length && !mRaf) mRaf = requestAnimationFrame(mloop);
+  };
 
   // ---------- stacking project cards ----------
   const TOP = 84;

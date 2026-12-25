@@ -70,11 +70,6 @@
     });
     document.body.appendChild(rail);
   };
-  const railUpdate = () => {
-    if (!rail) return; let act = -1;
-    [...rail.children].forEach((b, i) => { if (b.__h.getBoundingClientRect().top < innerHeight * .4) act = i; });
-    [...rail.children].forEach((b, i) => { const d = b.firstChild; b.setAttribute('aria-current', i === act ? 'true' : 'false'); d.style.opacity = i === act ? 1 : .3; d.style.background = i === act ? 'var(--accent)' : 'var(--ink)'; d.style.transform = i === act ? 'scale(1.7)' : 'scale(1)'; });
-  };
 
   // mobile glass contact bar (home)
   let bar;
@@ -84,27 +79,37 @@
     bar.style.cssText = 'position:fixed;left:50%;bottom:16px;translate:-50% 20px;opacity:0;pointer-events:none;z-index:55;text-decoration:none;font:500 15px Hanken Grotesk,sans-serif;color:var(--paper);background:color-mix(in srgb,var(--ink) 82%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);padding:0 26px;min-height:48px;display:none;align-items:center;border-radius:999px;box-shadow:0 14px 34px -12px rgba(22,23,26,.6);transition:opacity .4s,translate .5s ' + EASE;
     document.body.appendChild(bar);
   };
-  const barUpdate = () => {
-    const ce = document.getElementById('contact'); if (!bar || !ce) return; const c = ce.getBoundingClientRect();
-    const show = innerWidth < 761 && scrollY > innerHeight * .6 && c.top > innerHeight * .8;
-    bar.style.display = innerWidth < 761 ? 'inline-flex' : 'none';
-    bar.style.opacity = show ? 1 : 0; bar.style.translate = show ? '-50% 0' : '-50% 20px'; bar.style.pointerEvents = show ? 'auto' : 'none';
-  };
 
-  let tick = false;
+  let tick = false, cachedNav = null;
   const update = () => {
     tick = false;
     const y = scrollY, vh = innerHeight, max = document.documentElement.scrollHeight - vh;
-    const n = navEl(); if (n) { n.classList.add('mx-nav'); n.classList.toggle('mx-solid', y > 40); }
+    const n = (cachedNav && cachedNav.isConnected) ? cachedNav : (cachedNav = navEl());
     if (!top && document.body) mkTop();
-    if (top) { top.classList.toggle('on', y > vh * .8); top.querySelector('circle').style.strokeDashoffset = 144.5 * (1 - clamp(y / Math.max(1, max), 0, 1)); }
-    mkRail(); railUpdate(); mkBar(); barUpdate();
-    if (reduced) return;
-    exits.forEach(f => {
-      if (!f.isConnected) return exits.delete(f);
-      const r = f.getBoundingClientRect(), t = clamp(1 - r.bottom / (vh * .45), 0, 1);
-      f.style.scale = t > 0 && r.bottom > -vh ? (1 - .05 * t).toFixed(3) : '';
-      f.style.opacity = t > 0 && r.bottom > -vh ? (1 - .35 * t).toFixed(3) : '';
+    mkRail(); mkBar();
+    const topBtn = top, circle = topBtn && topBtn.querySelector('circle');
+    const railAct = rail ? [...rail.children].reduce((acc, b, i) => (b.__h.getBoundingClientRect().top < vh * .4 ? i : acc), -1) : -1;
+    const contactEl = bar ? document.getElementById('contact') : null;
+    const contactTop = contactEl ? contactEl.getBoundingClientRect().top : 0;
+    const exitReads = !reduced ? [...exits].filter(f => f.isConnected).map(f => [f, f.getBoundingClientRect().bottom]) : [];
+    if (n) { n.classList.add('mx-nav'); n.classList.toggle('mx-solid', y > 40); }
+    if (topBtn) { topBtn.classList.toggle('on', y > vh * .8); circle.style.strokeDashoffset = 144.5 * (1 - clamp(y / Math.max(1, max), 0, 1)); }
+    if (rail) {
+      [...rail.children].forEach((b, i) => {
+        const d = b.firstChild, on = i === railAct;
+        b.setAttribute('aria-current', on ? 'true' : 'false');
+        d.style.opacity = on ? 1 : .3; d.style.background = on ? 'var(--accent)' : 'var(--ink)'; d.style.transform = on ? 'scale(1.7)' : 'scale(1)';
+      });
+    }
+    if (bar && contactEl) {
+      const show = innerWidth < 761 && y > vh * .6 && contactTop > vh * .8;
+      bar.style.display = innerWidth < 761 ? 'inline-flex' : 'none';
+      bar.style.opacity = show ? 1 : 0; bar.style.translate = show ? '-50% 0' : '-50% 20px'; bar.style.pointerEvents = show ? 'auto' : 'none';
+    }
+    exitReads.forEach(([f, bottom]) => {
+      const t = clamp(1 - bottom / (vh * .45), 0, 1);
+      f.style.scale = t > 0 && bottom > -vh ? (1 - .05 * t).toFixed(3) : '';
+      f.style.opacity = t > 0 && bottom > -vh ? (1 - .35 * t).toFixed(3) : '';
     });
   };
   const on = () => { if (!tick) { tick = true; requestAnimationFrame(update); } };

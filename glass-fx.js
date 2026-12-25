@@ -11,12 +11,12 @@
   };
 
   const css = `
-.gl-bg{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:var(--paper)}
-.gl-bg__img{position:absolute;inset:-8%;width:116%;height:116%;background:url('assets/portrait.webp') 68% 22%/cover no-repeat;filter:blur(26px) saturate(1.5) contrast(1.06);opacity:.46;transform:scale(1.06);will-change:transform;transition:opacity .45s,filter .45s}
-:root[data-theme=dark] .gl-bg__img{opacity:.52;filter:blur(26px) saturate(1.5) contrast(1.08) brightness(.8)}
-.gl-bg__veil{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(115% 85% at 72% 20%,color-mix(in srgb,var(--paper) 34%,transparent),color-mix(in srgb,var(--paper) 76%,transparent) 72%),linear-gradient(180deg,color-mix(in srgb,var(--paper) 32%,transparent),color-mix(in srgb,var(--paper) 72%,transparent));-webkit-backdrop-filter:blur(42px) saturate(1.8);backdrop-filter:blur(42px) saturate(1.8);transition:background .45s}
-:root[data-theme=dark] .gl-bg__veil{background:radial-gradient(115% 85% at 72% 20%,rgba(17,18,20,.42),rgba(17,18,20,.82) 70%),linear-gradient(180deg,rgba(17,18,20,.36),rgba(17,18,20,.76));-webkit-backdrop-filter:blur(46px) saturate(1.85);backdrop-filter:blur(46px) saturate(1.85)}
-@media (prefers-reduced-transparency:reduce){.gl-bg{display:none!important}.gl-bg__veil{display:none!important}}
+.gl-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:var(--paper);contain:strict}
+.gl-bg__img{position:absolute;inset:-12%;width:124%;height:124%;background:url('assets/portrait.webp') 68% 22%/cover no-repeat;filter:blur(52px) saturate(1.85) contrast(1.06);opacity:.46;transform:scale(1.06);will-change:transform;transition:opacity .45s}
+:root[data-theme=dark] .gl-bg__img{opacity:.52;filter:blur(52px) saturate(1.85) contrast(1.08) brightness(.78)}
+.gl-bg__veil{position:absolute;inset:0;pointer-events:none;background:radial-gradient(115% 85% at 72% 20%,color-mix(in srgb,var(--paper) 34%,transparent),color-mix(in srgb,var(--paper) 76%,transparent) 72%),linear-gradient(180deg,color-mix(in srgb,var(--paper) 32%,transparent),color-mix(in srgb,var(--paper) 72%,transparent));transition:background .45s}
+:root[data-theme=dark] .gl-bg__veil{background:radial-gradient(115% 85% at 72% 20%,rgba(17,18,20,.42),rgba(17,18,20,.82) 70%),linear-gradient(180deg,rgba(17,18,20,.36),rgba(17,18,20,.76))}
+@media (prefers-reduced-transparency:reduce){.gl-bg{display:none!important}}
 .gf-mount{display:block;width:100%}
 .gf-root{--gf-px:0;--gf-py:0;--gf-sp:0;--gf-ease:cubic-bezier(.2,.8,.2,1);--gf-spring:cubic-bezier(.16,1,.3,1);--gf-hinge:0deg;--gf-lift:42px;--gf-spread:0px;--gf-fan:0deg;--gf-stack:15px;--gf-ink:#16171A;--gf-soft:#5F6166;position:relative;display:block;isolation:isolate;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 .gf-root[data-tone=dark]{--gf-ink:#F4F2EC;--gf-soft:rgba(244,242,236,.66)}
@@ -64,20 +64,17 @@ a.gf-sheet{cursor:pointer}
 .gf-back,.gf-brim{transition:translate 1s var(--gf-ease),opacity .9s var(--gf-ease)}
 .gf-root[data-entered] .gf-sheet{transition-delay:calc(var(--gf-depth)*40ms),0s,calc(.18s + var(--gf-depth)*90ms),calc(.18s + var(--gf-depth)*90ms)}
 .gf-root[data-entered] .gf-front{transition-delay:0s,.42s,.42s}
-.gl-btn{background:rgba(255,255,255,.42)!important;-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6);border-color:rgba(255,255,255,.7)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 0 0 1px rgba(22,23,26,.14),0 10px 20px -12px rgba(22,23,26,.35);transition:background .3s,color .3s,box-shadow .3s}
-.gl-btn:hover{background:rgba(22,23,26,.88)!important;color:#F4F2EC!important}
 @media (prefers-reduced-motion:reduce){.gf-root *{transition-duration:0s!important;transition-delay:0s!important}}
 `;
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
-  // Full-page portrait backdrop + Apple frosted glass overlay
+  // Full-page portrait backdrop + Apple frosted tint overlay (single composited container)
   const bg = document.createElement('div'); bg.className = 'gl-bg'; bg.setAttribute('aria-hidden', 'true');
   const bgImg = document.createElement('div'); bgImg.className = 'gl-bg__img';
-  const veil = document.createElement('div'); veil.className = 'gl-bg__veil'; veil.setAttribute('aria-hidden', 'true');
-  bg.appendChild(bgImg);
+  const veil = document.createElement('div'); veil.className = 'gl-bg__veil';
+  bg.append(bgImg, veil);
   const mountBg = () => {
     if (!document.body || bg.isConnected) return;
-    document.body.prepend(veil);
     document.body.prepend(bg);
   };
   mountBg();
@@ -135,19 +132,20 @@ a.gf-sheet{cursor:pointer}
     folders.push(root); onScroll();
   };
 
-  // scroll: portrait glass backdrop parallax, folder parallax and viewport peek, heading blur-in
+  // scroll: portrait glass backdrop parallax, folder parallax and viewport peek
   let tk = false;
   const update = () => {
     tk = false;
-    mountBg();
+    const y = scrollY, vh = innerHeight;
+    const max = !reduced ? Math.max(1, document.documentElement.scrollHeight - vh) : 1;
+    const rects = folders.map(root => root.isConnected ? root.getBoundingClientRect() : null);
     if (!reduced && bgImg.isConnected) {
-      const y = scrollY, h = Math.max(1, document.documentElement.scrollHeight - innerHeight), p = Math.min(1, Math.max(0, y / h));
+      const p = Math.min(1, Math.max(0, y / max));
       bgImg.style.transform = `translate3d(0,${(p * -42).toFixed(1)}px,0) scale(${(1.06 + p * .08).toFixed(3)})`;
     }
-    folders.forEach(root => {
-      if (!root.isConnected) return;
-      const r = root.getBoundingClientRect(), c = (r.top + r.height / 2) / innerHeight;
-      if (r.bottom < -100 || r.top > innerHeight + 100) return;
+    folders.forEach((root, i) => {
+      const r = rects[i]; if (!r || r.bottom < -100 || r.top > vh + 100) return;
+      const c = (r.top + r.height / 2) / vh;
       root.style.setProperty('--gf-sp', Math.max(-1, Math.min(1, (c - .5) * 2)).toFixed(3));
       root.toggleAttribute('data-peek', !reduced && c > .38 && c < .62 && !root.hasAttribute('data-open'));
     });
@@ -155,16 +153,12 @@ a.gf-sheet{cursor:pointer}
   function onScroll() { if (!tk) { tk = true; requestAnimationFrame(update); } }
   addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
 
-  const hio = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return; hio.unobserve(e.target);
-    e.target.animate([{ filter: 'blur(14px)', opacity: 0, letterSpacing: '.02em' }, { filter: 'blur(0)', opacity: 1, letterSpacing: '' }], { duration: 1100, easing: 'cubic-bezier(.2,.75,.2,1)', fill: 'backwards' });
-  }), { rootMargin: '0px 0px -10% 0px' });
-
   const scan = () => {
-    if (ready) document.querySelectorAll('[data-gfolder]').forEach(build);
+    mountBg();
+    document.querySelectorAll('[data-gfolder]').forEach(build);
   };
-  let q = false;
-  new MutationObserver(() => { if (!q) { q = true; requestAnimationFrame(() => { q = false; scan(); }); } }).observe(document.documentElement, { childList: true, subtree: true });
-  let ready = false;
-  addEventListener('load', () => setTimeout(() => { ready = true; scan(); }, 700)); scan(); onScroll();
+  const scheduleScan = () => ('requestIdleCallback' in window ? requestIdleCallback(scan, { timeout: 600 }) : setTimeout(scan, 150));
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scheduleScan, { once: true });
+  else scheduleScan();
+  onScroll();
 })();
