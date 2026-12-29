@@ -235,6 +235,7 @@
   document.addEventListener('pointerdown', e => {
     const el = e.target.closest && e.target.closest('button, a[href], [role="button"], [onclick]');
     if (!el || el.closest('[role="dialog"][aria-label="Image viewer"]')) return;
+    if (el.closest('.wk-title')) return; // its click area covers the whole card, so it must not shrink
     const r = el.getBoundingClientRect(); if (r.width > 700 || r.height > 400) return;
     const cs = getComputedStyle(el), pill = cs.borderRadius !== '0px' || cs.display.includes('flex') || el.tagName === 'BUTTON';
     el.animate([{ scale: '1' }, { scale: '.95', offset: .35 }, { scale: '1' }], { duration: 420, easing: 'cubic-bezier(.16,1,.3,1)' });

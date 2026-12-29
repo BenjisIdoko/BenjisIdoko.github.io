@@ -19,7 +19,7 @@
   matchMedia('(max-width: 760px)').addEventListener('change', e => { if (!e.matches) setMenu(false); });
 
   /* Work filters */
-  const groups = { all: ['cng', 'pf', 'unitora', 'nj', 'hr'], client: ['pf', 'unitora', 'nj', 'hr'], own: ['cng'] };
+  const groups = { all: ['cng', 'pf', 'unitora', 'nj', 'hr', 'bpool', 'reyf'], client: ['pf', 'unitora', 'nj', 'hr', 'bpool', 'reyf'], own: ['cng'] };
   const chips = $$('[data-filter]');
   chips.forEach(chip => chip.addEventListener('click', () => {
     const f = chip.dataset.filter;
