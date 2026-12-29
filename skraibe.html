@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en" data-glass="B">
+<head>
+    <meta charset="utf-8" />
+    <script>(function(){try{var t=localStorage.getItem('bie-theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}})()</script>
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+        content="Case study: Skraibe, the church management app for The Transforming Church, Ushafa, designed and built by Benjamin Emmanuel."
+        name="description" />
+    <meta content="#F4F2EC" name="theme-color" />
+    <meta content="website" property="og:type" />
+    <meta content="Skraibe: Benjamin Emmanuel" property="og:title" />
+    <meta
+        content="Case study: Skraibe, the church management app for The Transforming Church, Ushafa, designed and built by Benjamin Emmanuel."
+        property="og:description" />
+    <link href="https://benjisidoko.github.io/skraibe.html" rel="canonical" />
+    <meta content="https://benjisidoko.github.io/skraibe.html" property="og:url" />
+    <meta content="https://benjisidoko.github.io/assets/portrait.jpg" property="og:image" />
+    <meta content="560" property="og:image:width" />
+    <meta content="700" property="og:image:height" />
+    <meta content="summary" name="twitter:card" />
+    <meta content="Skraibe: Benjamin Emmanuel" name="twitter:title" />
+    <meta
+        content="Case study: Skraibe, the church management app for The Transforming Church, Ushafa, designed and built by Benjamin Emmanuel."
+        name="twitter:description" />
+    <meta content="https://benjisidoko.github.io/assets/portrait.jpg" name="twitter:image" />
+    <link
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316171A'/%3E%3Ccircle cx='44' cy='44' r='7' fill='%232B4AA0'/%3E%3C/svg%3E"
+        rel="icon" />
+
+
+    <title>Skraibe: Benjamin Emmanuel</title>
+    <link rel="preload" as="image" href="assets/hr/card-views.jpg" fetchpriority="high" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap"
+        rel="stylesheet"
+        media="print"
+        onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet" /></noscript>
+
+    <style>
+/* Hallmark · checked: 2026-11-18 · genre: editorial (inferred)
+ * floor: label rules 54 and 67 kept by request · fixed: 7a, 19, 28a, 34, 48, 63, F1 · structural: 58, 8, 9 printed
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · dismissed 41 · text on these glass surfaces inherits the page ink token, which flips with the theme */
+/* Hallmark · dismissed F24 · the glass panels pair a light rim with a soft shadow on purpose, as frosted glass does */
+/* Hallmark · waive 26b · not a form control, no aria-disabled anywhere · there are no form controls on this page, so no disabled state exists to style */
+:root{--hi-12:rgba(255,255,255,.12);--hi-18:rgba(255,255,255,.18);--hi-35:rgba(255,255,255,.35);--glass:rgba(254,253,251,.48);--glass-strong:rgba(254,253,251,.74);--glass-tint:rgba(254,253,251,.34);--rim:rgba(255,255,255,.82);--blur:blur(32px) saturate(1.9);--glass-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 .5px rgba(255,255,255,.55),0 1px 2px rgba(22,23,26,.06),0 24px 52px -24px color-mix(in srgb,var(--shade) 36%,transparent);--invert-bg:#16171A;--invert-fg:#F4F2EC;--shade:#16171A;color-scheme:light;--case-ink:var(--case-navy);--font-body:'Hanken Grotesk',system-ui,sans-serif;--ink:#16171a;--ink-soft:#5f6166;--ink-2:#3c3e43;--accent:#2b4aa0;--rule:#ddd8cd;--paper:#f4f2ec;--case-green:#1d6b4f;--surface:#FEFDFB;--case-navy:#16233f;--rule-strong:#cfcabf;--rule-soft:#e3dfd5;--live:#2e9e63;--on-ink-2:#d6d5cf;--paper-deep:#e8e4da;--rule-dark:#c9c4b8;--accent-on-ink:#8fa6e8;--on-ink-3:#b4b3ae;--live-tint:#e6f2ea;--live-ink:#1f6e45;--on-ink-4:#a09f9a;--gold:#c9a45c;--line-ink:#45464b;--line-ink-2:#2e2f33;--accent-deep:#1f3a85;--navy-card:#1b2a4a;--green-2:#1f7a4c;--accent-light:#3a5dbf;--accent-mid:#243f8c;--live-light:#dcf2e6;--green-3:#5e9e83;--slate:#4a5877}
+:root[data-theme=dark]{--glass:rgba(30,32,38,.46);--glass-strong:rgba(28,30,36,.74);--glass-tint:rgba(255,255,255,.06);--rim:rgba(255,255,255,.17);--blur:blur(32px) saturate(1.9);--glass-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 0 .5px rgba(255,255,255,.1),0 2px 4px rgba(0,0,0,.38),0 28px 56px -24px rgba(0,0,0,.82);color-scheme:dark;--paper:#111214;--paper-deep:#18191C;--surface:#1B1C1F;--ink:#ECEAE4;--ink-2:#CFCDC6;--ink-soft:#A1A3A9;--rule:#2B2D31;--rule-soft:#25272B;--rule-strong:#3B3D43;--rule-dark:#4B4D54;--accent:#8FA6E8;--live-ink:#79D6A6;--live-tint:#143022;--case-ink:#B3C3F5}
+.theme-toggle{flex:none;width:44px;height:44px;border-radius:999px;border:1px solid var(--rule-strong);background:transparent;color:var(--ink);display:inline-grid;place-items:center;cursor:pointer;margin-right:8px;transition:background-color .2s,border-color .2s}
+.theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.theme-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .ti-sun{display:none}
+:root[data-theme=dark] .theme-toggle .ti-moon{display:none}
+:root[data-theme=dark] .theme-toggle .ti-sun{display:inline}
+:root[data-theme=dark] img:not([data-keep]){filter:brightness(.92)}
+html{overflow-x:clip}
+body{overflow-x:clip}
+html,body,#dc-root,#dc-root>.sc-host{height:auto!important;min-height:100%}
+
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration-color:var(--rule-dark);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+::selection{background:var(--accent);color:var(--surface)}
+
+.scp0:focus { top: 12px !important; }
+.scp1:hover { border-color: var(--ink) !important; }
+.scp2:hover { background: var(--accent) !important; color: var(--surface) !important; }
+.scp3:hover { border-color: var(--invert-fg) !important; color: var(--invert-fg) !important; }
+.scp4:hover { transform: translateY(-4px) !important; border-color: var(--ink) !important; color: var(--ink) !important; }
+.scp5:hover { color: var(--accent-on-ink) !important; }
+
+[hidden]{display:none!important}
+
+/* Interface polish: type, surfaces, hit areas, press feedback */
+p,li,dd{text-wrap:pretty}
+[data-count],[data-clock],[data-filter],dl dd{font-variant-numeric:tabular-nums}
+img:not([aria-hidden]){outline:1px solid color-mix(in srgb, var(--ink) 8%, transparent);outline-offset:-1px}
+header a,header [data-inspect-toggle],footer a,#about dl a{position:relative}
+header a::after,header [data-inspect-toggle]::after,footer a::after,#about dl a::after{content:"";position:absolute;inset:-13px -8px}
+header [data-inspect-toggle]::after,header a.scp2::after{inset:-5px -4px}
+:is(.scp2,.scp6,.scp8,#work button,header [data-inspect-toggle],header [data-action=menu-toggle],footer button):not(.mx-top){transition:transform .15s cubic-bezier(.2,.7,.2,1),background-color .2s,color .2s,border-color .2s}
+:is(.scp2,.scp6,.scp8,#work button,header [data-inspect-toggle],header [data-action=menu-toggle],footer button):not(.mx-top):active{transform:scale(.96)}
+
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+[data-show][hidden],[data-if][hidden]{display:none!important}
+
+@media (max-width:520px){header [data-inspect-toggle]{display:none!important}}
+/* Glass: Apple-grade vibrancy materials (backdrop blur + saturate + specular inner rim) */
+body{position:relative}
+main{position:relative;z-index:0}
+.wk-card{background:var(--glass);border-color:var(--rim);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--glass-shadow)}
+.wk-chips li{background:var(--glass-tint);border:1px solid var(--rim);-webkit-backdrop-filter:blur(16px) saturate(1.6);backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.wk-live-pill{background:color-mix(in srgb,var(--live) 16%,transparent);border:1px solid color-mix(in srgb,var(--live) 26%,transparent);-webkit-backdrop-filter:blur(12px) saturate(1.4);backdrop-filter:blur(12px) saturate(1.4)}
+.wk-dialog{background:var(--glass-strong);border:1px solid var(--rim);-webkit-backdrop-filter:blur(36px) saturate(1.9);backdrop-filter:blur(36px) saturate(1.9);box-shadow:var(--glass-shadow)}
+.wk-dialog__bar{background:transparent;border-bottom-color:var(--rim)}
+.wk-close,.wk-btn:not(.wk-btn--primary){background:var(--surface)}
+.theme-toggle{background:transparent;border-color:var(--rule-strong)}
+#experience>ol{background:var(--glass);border:1px solid var(--rim);border-radius:24px;padding:4px clamp(16px,3vw,32px)!important;-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--glass-shadow)}
+#experience>ol>li:first-child{border-top-color:transparent!important}
+#experience>ol>li:last-child{border-bottom-color:transparent!important}
+#about dl{background:var(--glass);border:1px solid var(--rim);border-radius:24px;padding:4px clamp(16px,3vw,28px);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--glass-shadow)}
+#about dl>dt:first-of-type,#about dl>dd:first-of-type{border-top-color:transparent!important}
+#about dl>dt:last-of-type,#about dl>dd:last-of-type{border-bottom-color:transparent!important}
+footer#contact{background:color-mix(in srgb,var(--invert-bg) 82%,transparent)!important;-webkit-backdrop-filter:blur(32px) saturate(1.7);backdrop-filter:blur(32px) saturate(1.7);border-top:1px solid var(--hi-18)}
+[aria-label="Site menu"]{background:color-mix(in srgb,var(--invert-bg) 86%,transparent)!important;-webkit-backdrop-filter:blur(32px) saturate(1.7);backdrop-filter:blur(32px) saturate(1.7)}
+[data-tk=front]{background:linear-gradient(color-mix(in srgb,var(--accent-light) 72%,transparent),color-mix(in srgb,var(--accent) 64%,transparent) 40%,color-mix(in srgb,var(--accent-mid) 72%,transparent))!important;-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);box-shadow:inset 0 1px 0 var(--hi-35),0 36px 50px -28px color-mix(in srgb,var(--shade) 50%,transparent)!important}
+main ol{background:var(--glass);border:1px solid var(--rim);border-radius:24px;padding:4px clamp(16px,3vw,28px)!important;-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--glass-shadow)}
+main ol>li:first-child{border-top-color:transparent!important}
+main ol>li:last-child{border-bottom-color:transparent!important}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:var(--surface);--glass-strong:var(--surface);--glass-tint:var(--paper-deep)}footer#contact,[aria-label="Site menu"]{background:var(--invert-bg)!important}}
+@media (prefers-reduced-transparency:reduce){:root{--glass:var(--surface);--glass-strong:var(--surface);--glass-tint:var(--paper-deep);--blur:none}.wk-card,.wk-dialog,.wk-chips li,#experience>ol,#about dl,[data-tk=row],[data-tk=front],footer#contact,[aria-label="Site menu"]{-webkit-backdrop-filter:none;backdrop-filter:none}footer#contact,[aria-label="Site menu"]{background:var(--invert-bg)!important}}
+</style>
+<style>
+.wk-phones{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-end;gap:3%;padding:8% 10% 0}
+.wk-phones img{height:100%;width:auto;border-radius:16px 16px 0 0;box-shadow:0 24px 48px -24px color-mix(in srgb, var(--shade) 60%, transparent);outline:0}
+.wk-demo{display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:8px}
+.wk-phone{position:relative;width:min(300px,100%);aspect-ratio:390/844;border:8px solid #0c0d10;border-radius:40px;overflow:hidden;background:#0c0d10;box-sizing:content-box}
+.wk-phone img{display:block;width:100%;height:100%}
+.wk-spot{position:absolute;border:0;padding:0;background:none;cursor:pointer;border-radius:14px;box-shadow:0 0 0 2px rgb(255 190 60/.85);animation:wk-ping 1.8s ease-out infinite}
+.wk-spot:hover,.wk-spot:focus-visible{background:rgb(255 190 60/.22);outline:none;box-shadow:0 0 0 3px #ffbe3c;animation:none}
+@keyframes wk-ping{0%,60%{box-shadow:0 0 0 2px rgb(255 190 60/.85)}30%{box-shadow:0 0 0 5px rgb(255 190 60/.35)}}
+@media (prefers-reduced-motion:reduce){.wk-spot{animation:none}}
+.wk-demo p{margin:0;font-size:14px;color:var(--ink-soft);text-align:center}
+.wk-demo .wk-restart{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule);background:none;color:var(--ink);font:500 14px "Hanken Grotesk";cursor:pointer}
+</style>
+</head>
+<body>
+<a class="scp0" href="#main" style="position: absolute; left: 16px; top: -80px; z-index: 60; background: var(--ink); color: var(--paper); padding: 12px 18px; border-radius: 999px; text-decoration: none; font-size: 14px;">Skip to content</a><header style="position: sticky; top: 0px; z-index: 20; padding: 12px clamp(12px, 3vw, 32px) 0px; pointer-events: none;">
+<div style="pointer-events: auto; max-width: 1100px; margin: 0px auto; padding: 6px 6px 6px 22px; min-height: 56px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: color-mix(in srgb, var(--paper) 66%, transparent); backdrop-filter: blur(18px) saturate(1.5); border: 1px solid color-mix(in srgb, var(--ink) 8%, transparent); border-radius: 999px; box-shadow: color-mix(in srgb, var(--surface) 60%, transparent) 0px 1px 0px inset, color-mix(in srgb, var(--shade) 40%, transparent) 0px 12px 32px -20px;">
+<a href="index.html" style='font-family: "Familjen Grotesk"; font-weight: 700; font-size: 24px; letter-spacing: -0.03em; text-decoration: none; color: var(--ink);'>bie<span style="color: var(--accent);">.</span></a>
+<div style='display: flex; align-items: center; gap: 8px; font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; max-width: max(0px, -1e+06px + 100000vw); margin-right: auto;'><span data-pulse="" style="width: 7px; height: 7px; border-radius: 50%; background: var(--live); flex-shrink: 0;"></span><span>Available for projects</span><span style="color: var(--rule-dark);">/</span><span data-clock=""></span></div>
+<nav aria-label="Primary" style="display: flex; align-items: center; gap: clamp(14px, 2.4vw, 32px); font-size: 14px;"><button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false"><svg class="ti-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ti-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+<button aria-pressed="false" class="scp1" data-inspect-toggle="" style='font: 500 12px "Spline Sans Mono"; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0px 8px 0px 12px; border-radius: 999px; border: 1px solid var(--rule-strong); background: transparent; color: var(--ink); cursor: pointer;' title="Inspect this site (press I)">Inspect <span style="display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 5px; background: var(--ink); color: var(--paper); font-size: 12px;">I</span></button>
+<a href="index.html#work" style="text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap;">← All work</a>
+<a class="scp2" href="index.html#contact" style="text-decoration: none; background: var(--ink); color: var(--paper); padding: 0px 16px; min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap; border-radius: 999px;">Contact</a>
+</nav>
+</div></header><main id="main">
+<section style="max-width: 1240px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 48px) 0px;">
+<div style='display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); letter-spacing: 0.04em; margin-bottom: 24px;'>
+<span style="color: var(--case-ink);">Case study 03</span><span>Skraibe</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; background: var(--live-tint); color: var(--live-ink); padding: 3px 9px; border-radius: 999px;"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--live);"></span>Live</span>
+</div>
+<h1 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(44px, 6.6vw, 92px); line-height: 0.98; letter-spacing: -0.045em; margin: 0px; max-width: 14ch; text-wrap: balance;'>One app for running a church’s ministry</h1>
+<p style="font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: var(--ink-2); max-width: 40em; margin: 28px 0px 0px; text-wrap: pretty;">Ministry and care in one place: volunteers, attendance, follow-up, children’s check-in, inventory and more.</p>
+<dl style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 0px 16px; margin: 40px 0px 0px; border-top: 1px solid var(--ink);">
+<div style="padding: 18px 20px 0px 0px;"><dt style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em;'>Role</dt><dd style="margin: 6px 0px 0px;">Product designer, then designer and developer</dd></div>
+<div style="padding: 18px 20px 0px 0px;"><dt style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em;'>Platform</dt><dd style="margin: 6px 0px 0px;">Installable PWA, tablet kiosk, desktop</dd></div>
+<div style="padding: 18px 20px 0px 0px;"><dt style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em;'>Scope</dt><dd style="margin: 6px 0px 0px;">UI design, build, member portal, kiosk, leader dashboard</dd></div>
+<div style="padding: 18px 20px 0px 0px;"><dt style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em;'>Live</dt><dd style="margin: 6px 0px 0px;"><a href="https://ttcushafa.vercel.app" rel="noopener" target="_blank">ttcushafa.vercel.app ↗</a></dd></div>
+</dl>
+<div style="margin-top: clamp(32px, 5vw, 48px); background: color-mix(in srgb, var(--case-navy) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 24px; padding: clamp(16px, 3vw, 40px);">
+<div style="position: relative; aspect-ratio: 16 / 10;"><img alt="Skraibe office dashboard and phone screens with demo data" fetchpriority="high" width="1440" height="900" src="assets/hr/card-views.jpg" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 14px; display: block;"/></div>
+</div>
+</section>
+<section style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(28px, 4vw, 56px);">
+<div>
+<h2 style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--case-ink); margin: 0px 0px 12px; font-weight: 400;'>Goal</h2>
+<p style="font-size: 17px; line-height: 1.6; margin: 0px; text-wrap: pretty;">Get attendance recorded accurately, on the day, by the people who were actually there.</p>
+</div>
+<div>
+<h2 style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin: 0px 0px 12px; font-weight: 400;'>Context</h2>
+<p style="font-size: 17px; line-height: 1.6; margin: 0px; color: var(--ink-2); text-wrap: pretty;">The Transforming Church, Ushafa tracked its workers in a Google Sheet. People filled it in late, some came back weeks later to fill in what they had missed, and others could not open it. The records could not be trusted, so the church stopped using it.</p>
+</div>
+<div>
+<h2 style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin: 0px 0px 12px; font-weight: 400;'>Outcome</h2>
+<p style="font-size: 17px; line-height: 1.6; margin: 0px; color: var(--ink-2); text-wrap: pretty;">Adopted by my local branch of the church and used every Sunday and Thursday. Records are on time and reliable, and leaders use them to see how people and departments are doing and who needs follow-up.</p>
+</div>
+</div>
+<div style="margin-top: clamp(40px, 5vw, 64px);">
+<p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--case-ink); margin: 0px 0px 14px;'>Results</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 18px; overflow: hidden;">
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); padding: 20px 22px; display: flex; flex-direction: column; gap: 6px;"><span style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); letter-spacing: -0.03em; line-height: 1; color: var(--case-ink);'>9</span><span style="font-size: 14px; line-height: 1.4; color: var(--ink-2);">Areas of church life covered</span><span style='font-family: "Spline Sans Mono"; font-size: 11px; color: var(--ink-soft);'>Current</span></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); padding: 20px 22px; display: flex; flex-direction: column; gap: 6px;"><span style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); letter-spacing: -0.03em; line-height: 1; color: var(--case-ink);'>2×</span><span style="font-size: 14px; line-height: 1.4; color: var(--ink-2);">Services a week: Sunday and Thursday</span><span style='font-family: "Spline Sans Mono"; font-size: 11px; color: var(--ink-soft);'>Current</span></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); padding: 20px 22px; display: flex; flex-direction: column; gap: 6px;"><span style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); letter-spacing: -0.03em; line-height: 1; color: var(--case-ink); text-wrap: balance;'>3</span><span style="font-size: 14px; line-height: 1.4; color: var(--ink-2);">Levels of access: volunteer, team lead, administrator</span><span style='font-family: "Spline Sans Mono"; font-size: 11px; color: var(--ink-soft);'>Current</span></div>
+</div>
+<p style="font-size: 14px; line-height: 1.55; color: var(--ink-soft); max-width: 48em; margin: 14px 0px 0px;">Counts come from the church’s own use. Screens on this page show a made-up demo church, never real members.</p>
+</div>
+</section>
+<section id="system" style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
+<h2 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.04em; line-height: 1.02; margin: 0px 0px 16px; max-width: 20ch; text-wrap: balance;'>One system for people and records</h2>
+<p style="margin: 0px 0px 32px; max-width: 60ch; font-size: 17px; line-height: 1.6; color: var(--ink-2);">It started with attendance: getting people in on time and knowing who was missing, so leaders could follow up. It has since grown into one home for the church’s people, services and care. Finance is deliberately switched off until it has been reviewed.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px;">
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Volunteers and attendance</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">One list and one pass each. Scan, tap or type to clock in.</p></div></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Service check-in</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Members scan a code at the door, or mark that they are watching online.</p></div></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Children’s check-in</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Safe drop-off and pickup with a private code.</p></div></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Visitor care</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Every first-timer has an owner, a stage and a trail of notes.</p></div></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Member portal</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Home, events, groups and sermons on any phone.</p></div></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Reports</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Who came and who was late, team by team, with export.</p></div></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Discipleship and calendar</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Courses and growth, service planning and hall booking.</p></div></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Greetings</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Birthdays and announcements, sent by a person over WhatsApp.</p></div></div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;"><div><b style="font-weight: 600; font-size: 17px;">Giving and inventory</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Bank details for giving, and a record of what the church owns.</p></div></div>
+</div>
+</section>
+<section id="process" style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
+<p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--case-ink); margin: 0px 0px 14px;'>Process</p>
+<h2 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.04em; line-height: 1.02; margin: 0px 0px 40px; max-width: 20ch; text-wrap: balance;'>From a spreadsheet nobody trusted to a record taken at the door</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-bottom: 48px;">
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border-radius: 18px; padding: 28px;"><p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin: 0px 0px 12px;'>Before</p><p style="margin: 0px; font-size: 17px; line-height: 1.6; color: var(--ink-2);">A shared Google Sheet, filled in late or weeks afterwards, that not everyone could open.</p></div>
+<div style="background: color-mix(in srgb, var(--case-navy) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); color: var(--invert-fg); border-radius: 18px; padding: 28px;"><p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin: 0px 0px 12px;'>After</p><p style="margin: 0px; font-size: 17px; line-height: 1.6;">Clock-in on the day by phone, kiosk or automatically, checked against the church’s location.</p></div>
+</div>
+<ol style="list-style: none; margin: 0px; padding: 0px;">
+<li style="display: grid; grid-template-columns: 48px minmax(0px, 1fr); gap: 16px; padding: 24px 0px; border-top: 1px solid var(--ink);"><span style='font-family: "Spline Sans Mono"; font-size: 13px; color: var(--case-ink); padding-top: 4px;'>01</span><div><h3 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.02em; line-height: 1.15; margin: 0px 0px 8px;'>The starting point</h3><p style="margin: 0px; color: var(--ink-2); font-size: 17px; line-height: 1.6; max-width: 44em; text-wrap: pretty;">I began on the UI, my main line of work, with two developers. About two months in, they moved on from what was unpaid work. I took over the build and finished it with AI coding tools.</p></div></li>
+<li style="display: grid; grid-template-columns: 48px minmax(0px, 1fr); gap: 16px; padding: 24px 0px; border-top: 1px solid var(--rule);"><span style='font-family: "Spline Sans Mono"; font-size: 13px; color: var(--case-ink); padding-top: 4px;'>02</span><div><h3 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.02em; line-height: 1.15; margin: 0px 0px 8px;'>Who shaped it</h3><p style="margin: 0px; color: var(--ink-2); font-size: 17px; line-height: 1.6; max-width: 44em; text-wrap: pretty;">I took feedback from the project director, who leads follow-up, and three or four other leaders on what the church would need. I also studied other apps for ideas.</p></div></li>
+<li style="display: grid; grid-template-columns: 48px minmax(0px, 1fr); gap: 16px; padding: 24px 0px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);"><span style='font-family: "Spline Sans Mono"; font-size: 13px; color: var(--case-ink); padding-top: 4px;'>03</span><div><h3 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.02em; line-height: 1.15; margin: 0px 0px 8px;'>Rolling it out</h3><p style="margin: 0px; color: var(--ink-2); font-size: 17px; line-height: 1.6; max-width: 44em; text-wrap: pretty;">Leadership announced it publicly. We put a QR code on several platforms and around church locations for everyone to scan and sign up, and team leads helped with short training and notes.</p></div></li>
+</ol>
+
+<div style="margin-top: 40px; background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: clamp(20px, 3vw, 32px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px 32px;">
+<p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin: 0px; grid-column: 1 / -1;'>Constraints</p>
+<p style="margin: 0px; font-size: 15px; line-height: 1.55; color: var(--ink);"><b style="font-weight: 600;">No budget, and the team moved on.</b> It was unpaid work, so the build had to be finished by one person.</p>
+<p style="margin: 0px; font-size: 15px; line-height: 1.55; color: var(--ink);"><b style="font-weight: 600;">Not everyone has data.</b> Clocking in could not depend on each person’s phone and connection.</p>
+</div>
+</section>
+<section style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
+<p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--case-ink); margin: 0px 0px 14px;'>Design</p>
+<h2 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.04em; line-height: 1.02; margin: 0px 0px 40px; max-width: 18ch;'>One thing to do on each screen</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: clamp(24px, 3vw, 40px) clamp(20px, 3vw, 32px);">
+
+
+
+<figure style="margin: 0px;">
+<div style="background: color-mix(in srgb, var(--case-navy) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 20px; padding: clamp(20px, 3vw, 40px); display: flex; justify-content: center;"><div style="position: relative; width: min(100%, clamp(200px, 40vw, 260px)); aspect-ratio: 9 / 19;"><img alt="Phone home screen with a clock-in button" loading="lazy" decoding="async" width="640" height="1385" src="assets/hr/app-home.jpg" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 28px; display: block;"/></div></div>
+<figcaption style="margin-top: 16px;"><b style="font-weight: 600;">Home</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px;">The next service and a single button to clock in.</p></figcaption>
+</figure>
+<figure style="margin: 0px;">
+<div style="background: color-mix(in srgb, var(--case-navy) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 20px; padding: clamp(20px, 3vw, 40px); display: flex; justify-content: center;"><div style="position: relative; width: min(100%, clamp(200px, 40vw, 260px)); aspect-ratio: 9 / 19;"><img alt="Clock-in screen showing distance from the church" loading="lazy" decoding="async" width="640" height="1385" src="assets/hr/app-clockin.jpg" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 28px; display: block;"/></div></div>
+<figcaption style="margin-top: 16px;"><b style="font-weight: 600;">Clock in</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px;">Shows how far you are from the church before you tap.</p></figcaption>
+</figure>
+<figure style="margin: 0px;">
+<div style="background: color-mix(in srgb, var(--case-navy) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 20px; padding: clamp(20px, 3vw, 40px); display: flex; justify-content: center;"><div style="position: relative; width: min(100%, clamp(200px, 40vw, 260px)); aspect-ratio: 9 / 19;"><img alt="Digital pass with a QR code, demo data" loading="lazy" decoding="async" width="640" height="1385" src="assets/hr/app-pass.jpg" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 28px; display: block;"/></div></div>
+<figcaption style="margin-top: 16px;"><b style="font-weight: 600;">Digital pass</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px;">A QR code the kiosk can scan.</p></figcaption>
+</figure>
+
+
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px; margin-top: 40px; align-items: start;">
+<figure style="margin: 0px;"><img src="assets/hr/demo-dashboard.jpg" alt="Office dashboard with demo data" width="1800" height="1126" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 12px;"><figcaption style="margin-top: 12px;"><b style="font-weight: 600;">Leaders’ overview</b><p style="margin: 4px 0px 0px; color: var(--ink-2); font-size: 15px;">Attendance and care at a glance.</p></figcaption></figure>
+<figure style="margin: 0px;"><img src="assets/hr/demo-attendance.jpg" alt="Attendance table with demo names" width="1800" height="1126" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 12px;"><figcaption style="margin-top: 12px;"><b style="font-weight: 600;">Attendance records</b><p style="margin: 4px 0px 0px; color: var(--ink-2); font-size: 15px;">Every record, filterable.</p></figcaption></figure>
+<figure style="margin: 0px;"><img src="assets/hr/demo-keypad.jpg" alt="Sanctuary kiosk keypad" width="1600" height="1112" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 12px;"><figcaption style="margin-top: 12px;"><b style="font-weight: 600;">Sanctuary kiosk</b><p style="margin: 4px 0px 0px; color: var(--ink-2); font-size: 15px;">For anyone who would rather not use a phone.</p></figcaption></figure>
+</div>
+</section>
+<section style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
+<p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--case-ink); margin: 0px 0px 14px;'>Build</p>
+<h2 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.04em; line-height: 1.02; margin: 0px; max-width: 20ch;'>React on the front, Express and Turso behind it</h2>
+<p style="font-size: 17px; line-height: 1.6; color: var(--ink-2); max-width: 40em; margin: 20px 0px 40px;">One codebase serves the volunteer’s phone, the sanctuary kiosk and the leaders’ desktop, and installs like an app without an app store.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px;">
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;">
+
+<div><b style="font-weight: 600; font-size: 17px;">Three ways to clock in</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">GPS from the phone, a PIN, name or badge scan at the kiosk, or automatic check-in.</p></div>
+</div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;">
+
+<div><b style="font-weight: 600; font-size: 17px;">Attendance becomes insight</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">Records roll up into attendance and availability measures for each person and department.</p></div>
+</div>
+<div style="background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border-color: var(--rim); box-shadow: var(--glass-shadow); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px;">
+
+<div><b style="font-weight: 600; font-size: 17px;">Follow-up built in</b><p style="color: var(--ink-soft); line-height: 1.5; margin: 6px 0px 0px; font-size: 15px;">First-timers and people who stop coming surface, so leaders know who to reach.</p></div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px;">
+<span style='font-family: "Spline Sans Mono"; font-size: 13px; border: 1px solid var(--rule-strong); padding: 6px 12px; border-radius: 999px;'>React</span>
+<span style='font-family: "Spline Sans Mono"; font-size: 13px; border: 1px solid var(--rule-strong); padding: 6px 12px; border-radius: 999px;'>TypeScript</span>
+<span style='font-family: "Spline Sans Mono"; font-size: 13px; border: 1px solid var(--rule-strong); padding: 6px 12px; border-radius: 999px;'>Vite</span>
+<span style='font-family: "Spline Sans Mono"; font-size: 13px; border: 1px solid var(--rule-strong); padding: 6px 12px; border-radius: 999px;'>Express</span>
+<span style='font-family: "Spline Sans Mono"; font-size: 13px; border: 1px solid var(--rule-strong); padding: 6px 12px; border-radius: 999px;'>Turso</span>
+<span style='font-family: "Spline Sans Mono"; font-size: 13px; border: 1px solid var(--rule-strong); padding: 6px 12px; border-radius: 999px;'>PWA</span>
+<span style='font-family: "Spline Sans Mono"; font-size: 13px; border: 1px solid var(--rule-strong); padding: 6px 12px; border-radius: 999px;'>Vercel</span>
+</div>
+</section>
+<section id="demo" style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
+<h2 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.04em; line-height: 1.02; margin: 0px 0px 32px;'>Try the phone app</h2>
+<div class="wk-demo" data-demo></div>
+</section>
+<section id="decisions" style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px) 0px;">
+<p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--case-ink); margin: 0px 0px 14px;'>Key decisions</p>
+<h2 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.04em; line-height: 1.02; margin: 0px 0px 40px;'>Choices that shaped the product</h2>
+<ol style="list-style: none; margin: 0px; padding: 0px;">
+<li style="padding: 32px 0px; border-top: 1px solid var(--ink);">
+<div style="display: flex; gap: 16px; align-items: baseline; margin-bottom: 20px;"><span style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(30px, 4vw, 40px); color: var(--case-ink); line-height: 1;'>1</span><h3 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.02em; line-height: 1.15; margin: 0px; text-wrap: balance;'>Build clock-in ourselves</h3></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px 32px; font-size: 15px; line-height: 1.55;">
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 6px;'>PROBLEM</p><p style="margin: 0px; color: var(--ink-2);">We first planned on a paid third-party clock-in tool. It did not give the best results and needed syncing across three places.</p></div>
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 6px;'>DECISION</p><p style="margin: 0px; color: var(--ink-2);">Dropped it and built clock-in into the app.</p></div>
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--case-ink); margin: 0px 0px 6px;'>RESULT</p><p style="margin: 0px;">No subscription, no syncing, and the record lives where it is used.</p></div>
+</div>
+</li>
+<li style="padding: 32px 0px; border-top: 1px solid var(--rule);">
+<div style="display: flex; gap: 16px; align-items: baseline; margin-bottom: 20px;"><span style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(30px, 4vw, 40px); color: var(--case-ink); line-height: 1;'>2</span><h3 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.02em; line-height: 1.15; margin: 0px; text-wrap: balance;'>Three ways in, not one</h3></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px 32px; font-size: 15px; line-height: 1.55;">
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 6px;'>PROBLEM</p><p style="margin: 0px; color: var(--ink-2);">People asked what would happen to anyone without mobile data or a suitable phone.</p></div>
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 6px;'>DECISION</p><p style="margin: 0px; color: var(--ink-2);">Offered GPS clock-in, a kiosk at church and automatic clock-in.</p></div>
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--case-ink); margin: 0px 0px 6px;'>RESULT</p><p style="margin: 0px;">Nobody has to rely on one method.</p></div>
+</div>
+</li>
+<li style="padding: 32px 0px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);">
+<div style="display: flex; gap: 16px; align-items: baseline; margin-bottom: 20px;"><span style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(30px, 4vw, 40px); color: var(--case-ink); line-height: 1;'>3</span><h3 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.02em; line-height: 1.15; margin: 0px; text-wrap: balance;'>Allow for GPS drift</h3></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px 32px; font-size: 15px; line-height: 1.55;">
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 6px;'>PROBLEM</p><p style="margin: 0px; color: var(--ink-2);">Phone GPS drifts, so a strict 200 m boundary would reject people who are on site.</p></div>
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 6px;'>DECISION</p><p style="margin: 0px; color: var(--ink-2);">A 200 m radius plus a 50 m tolerance, both adjustable by admins.</p></div>
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--case-ink); margin: 0px 0px 6px;'>RESULT</p><p style="margin: 0px;">A small GPS error at the edge does not turn someone on site away.</p></div>
+</div>
+</li>
+<li style="padding: 32px 0px; border-top: 1px solid var(--rule);">
+<div style="display: flex; gap: 16px; align-items: baseline; margin-bottom: 20px;"><span style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(30px, 4vw, 40px); color: var(--case-ink); line-height: 1;'>4</span><h3 style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.02em; line-height: 1.15; margin: 0px; text-wrap: balance;'>A person releases every child</h3></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px 32px; font-size: 15px; line-height: 1.55;">
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 6px;'>PROBLEM</p><p style="margin: 0px; color: var(--ink-2);">A screen on its own cannot tell who should take a child home.</p></div>
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 6px;'>DECISION</p><p style="margin: 0px; color: var(--ink-2);">The parent gets a private pickup code, and a team member checks the badge and the parent. The screen shows only the child’s first name.</p></div>
+<div><p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--case-ink); margin: 0px 0px 6px;'>RESULT</p><p style="margin: 0px;">The system never releases a child by itself, and no phone numbers are on display.</p></div>
+</div>
+</li>
+</ol>
+</section>
+<section style="max-width: 1240px; margin: 0px auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 48px);">
+<div style="background: color-mix(in srgb, var(--case-navy) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); color: var(--invert-fg); border-radius: 24px; padding: clamp(32px, 5vw, 64px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 32px; align-items: end;">
+<div>
+<p style='font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin: 0px 0px 14px;'>Result</p>
+<p style='font-family: "Familjen Grotesk"; font-weight: 500; font-size: clamp(24px, 2.6vw, 34px); letter-spacing: -0.02em; line-height: 1.3; margin: 0px; text-wrap: pretty;'>In weekly use at my local branch, at ttcushafa.vercel.app. The same records now help the church follow growth, welcome first-timers and follow up with people who drift away.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-start;">
+<a href="https://ttcushafa.vercel.app" rel="noopener" style="text-decoration: none; background: var(--gold); color: var(--case-navy); padding: 14px 22px; border-radius: 999px; font-weight: 600; font-size: 15px; white-space: nowrap; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center;" target="_blank">Open Skraibe ↗</a>
+<a class="scp3" href="mailto:benjaminemma360@gmail.com?subject=About%20Skraibe" style="text-decoration: none; border: 1px solid var(--slate); color: var(--invert-fg); padding: 13px 22px; border-radius: 999px; font-weight: 500; font-size: 15px; white-space: nowrap; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center;">Want something like this built? Let’s talk</a>
+</div>
+</div>
+<a class="scp4" href="cng-connect.html" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; align-items: center; margin-top: 24px; padding: clamp(24px, 3vw, 36px); border: 1px solid var(--rule); border-radius: 24px; text-decoration: none; color: var(--ink); transition: transform 0.35s cubic-bezier(.16,1,.3,1);">
+<div>
+<p style='font-family: "Spline Sans Mono"; font-size: 12px; color: var(--ink-soft); margin: 0px 0px 10px;'>Next case study →</p>
+<p style='font-family: "Familjen Grotesk"; font-weight: 600; font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.035em; line-height: 1.05; margin: 0px;'>CNG-Connect</p>
+<p style="color: var(--ink-soft); margin: 8px 0px 0px;">Helping drivers find gas before they join the queue.</p>
+</div>
+<div style="background: color-mix(in srgb, var(--case-green) 94%, transparent); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: inset 0 1px 0 var(--hi-18); border-radius: 16px; padding: 14px;"><div style="position: relative; aspect-ratio: 16 / 7;"><img alt="CNG-Connect station map screenshot" loading="lazy" decoding="async" width="1440" height="900" src="assets/live/cng.webp" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 10px; display: block;"/></div></div>
+</a>
+</section></main><footer style="background: var(--invert-bg); color: var(--on-ink-4);">
+<div style="max-width: 1240px; margin: 0px auto; padding: 28px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px;">
+<span>© 2026 Benjamin Emmanuel</span>
+<nav style="display: flex; flex-wrap: wrap; gap: 20px;">
+<a class="scp5" href="mailto:benjaminemma360@gmail.com" style="color: var(--on-ink-2); text-decoration: none;">Email</a>
+<a class="scp5" href="https://www.linkedin.com/in/benjamin-emmanuel-89941a4a/" rel="noopener" style="color: var(--on-ink-2); text-decoration: none;" target="_blank">LinkedIn</a>
+<a class="scp5" href="https://github.com/BenjisIdoko" rel="noopener" style="color: var(--on-ink-2); text-decoration: none;" target="_blank">GitHub</a>
+</nav>
+</div></footer>
+<script src="./work.js?v=90ba91c7" defer></script>
+<script src="./theme.js?v=b14549fe" defer></script>
+<script src="./site-fx.js?v=f718d8db" defer></script>
+<script src="./motion-fx.js?v=7f44bbcc" defer></script>
+<script src="./glass-fx.js?v=5188fd51" defer></script>
+<script src="./link-preview.js?v=dc71adf8" defer></script>
+<script src="./site.js?v=722750b4" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49cd887b3b284cb1a1e3eebc86b7bed9"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
