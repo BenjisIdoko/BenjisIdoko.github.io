@@ -1,4 +1,5 @@
-/* Colour theme: follows the system until a choice is saved, then keeps that choice. */
+/* Colour theme: follows the system unless the visitor picks the other one. Switching back to the
+   system's theme forgets the choice, so it follows the system again. */
 (() => {
   const KEY = 'bie-theme', root = document.documentElement;
   const mq = matchMedia('(prefers-color-scheme: dark)');
@@ -16,7 +17,10 @@
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('[data-theme-toggle]'); if (!b) return;
     const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    try { localStorage.setItem(KEY, next); } catch (err) {}
+    try {
+      if (next === (mq.matches ? 'dark' : 'light')) localStorage.removeItem(KEY);
+      else localStorage.setItem(KEY, next);
+    } catch (err) {}
     apply(next);
   });
   mq.addEventListener('change', e => { if (!saved()) apply(e.matches ? 'dark' : 'light'); });
